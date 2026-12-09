@@ -1,0 +1,4 @@
+THINK 3
+OPEN /shared/b.txt write as f
+APPEND f "override od C2"
+CLOSE f

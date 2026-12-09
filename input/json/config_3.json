@@ -1,0 +1,15 @@
+{
+  "settings": {
+    "max_running_agents": 2
+  },
+  "vfs": {
+    "mounts": [
+      { "source": "work/shared", "target": "/shared", "mode": "rw" },
+      { "source": "work/other", "target": "/other", "mode": "rw" }
+    ]
+  },
+  "agents": [
+    { "name": "C1", "arrival": 0, "priority": 1, "program": "input/agents/example3/c1.txt" },
+    { "name": "C2", "arrival": 0, "priority": 2, "program": "input/agents/example3/c2.txt" }
+  ]
+}

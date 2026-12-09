@@ -1,0 +1,15 @@
+{
+  "settings": {
+    "max_running_agents": 1
+  },
+  "vfs": {
+    "mounts": []
+  },
+  "agents": [
+    { "name": "B1", "arrival": 0, "priority": 5, "program": "input/agents/example2/b1.txt" },
+    { "name": "B2", "arrival": 2, "priority": 3, "program": "input/agents/example2/b2.txt" },
+    { "name": "B3", "arrival": 4, "priority": 1, "program": "input/agents/example2/b3.txt" },
+    { "name": "B4", "arrival": 0, "priority": 4, "program": "input/agents/example2/b4.txt" },
+    { "name": "B5", "arrival": 10, "priority": 2, "program": "input/agents/example2/b5.txt" }
+  ]
+}

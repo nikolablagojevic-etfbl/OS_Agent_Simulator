@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "max_running_agents": 2
+  },
+  "vfs": {
+    "mounts": [
+      { "source": "work/shared", "target": "/shared", "mode": "rw" }
+    ]
+  },
+  "agents": [
+    { "name": "a1", "arrival": 0, "priority": 1, "program": "input/agents/example1/a1.txt" },
+    { "name": "a2", "arrival": 0, "priority": 2, "program": "input/agents/example1/a2.txt" }
+  ]
+}

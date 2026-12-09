@@ -1,0 +1,4 @@
+OPEN /shared/b.txt write as b
+OPEN /shared/a.txt write as a
+APPEND b "A3\n"
+CLOSE b

@@ -1,0 +1,6 @@
+OPEN /shared/a.txt append as f
+APPEND f "podaci od C1"
+CLOSE f
+OPEN /other/other.txt write as f
+WRITE f "C1 override"
+CLOSE f
